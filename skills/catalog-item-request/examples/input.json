@@ -1,0 +1,13 @@
+{
+  "allowed": [
+    "headset",
+    "laptop stand",
+    "keyboard",
+    "webcam"
+  ],
+  "picked": [
+    "headset",
+    "laptop stand",
+    "keyboard"
+  ]
+}
